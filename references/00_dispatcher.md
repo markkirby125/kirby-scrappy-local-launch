@@ -24,6 +24,7 @@ Pull live rules via `agent-kb` MCP before diverging from defaults:
 - `kb_get("seo.core_updates.dec2026_entity_and_topical_map")` — `sole_trader_to_ltd_gap` & `warranty_gt_company_age` registry claim checks.
 - `kb_get("seo.ops.tiered_links_pr_and_entity_defense")` — Phone Lock and GBP Google-account blast-radius isolation.
 - `kb_get("seo.ai_search.offpage_topical_map")` — Two-layer off-page topical map, early YouTube + Facebook launch, and ~5-review directory sort arbitrage.
+- `kb_get("seo.local.brick_and_mortar_entity_audit")` — Inner-page NAP parity + JS DNI overlay (ban hardcoded alt tracking numbers), repeated review-block ban across town pages, synonym-service merge, and AI/RankOS town-page override until Two-Gate unlock.
 
 ---
 
